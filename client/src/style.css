@@ -1,0 +1,1395 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Yatra+One&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Mukta', sans-serif;
+    background: #FFFBF5;
+    color: #292329;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+:root {
+    --purple: #4A1942;
+    --yellow: #F2A900;
+    --green: #1F6B45;
+    --cream: #FFFBF5;
+    --text: #292329;
+    --muted: #6D6269;
+}
+
+
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--cream);
+    border-bottom: 1px solid #eee6df;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Yatra One', cursive;
+    color: var(--purple);
+    font-size: 30px;
+    line-height: 1;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--yellow);
+}
+
+.logo small {
+    display: block;
+    font-family: 'Mukta', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+    color: var(--muted);
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--purple);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-button {
+    background: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 11px 19px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.cart-button span {
+    background: var(--yellow);
+    color: #24151e;
+    padding: 2px 7px;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: var(--purple);
+    font-size: 25px;
+}
+
+.hero {
+    min-height: 580px;
+    padding: 65px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 540px;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: 'Yatra One', cursive;
+    color: var(--purple);
+    font-size: clamp(44px, 5vw, 64px);
+    line-height: 1.15;
+}
+
+.hero h1 span {
+    color: var(--yellow);
+}
+
+.hero-description {
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 16px;
+    max-width: 450px;
+    margin: 22px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-button {
+    display: inline-block;
+    background: var(--yellow);
+    color: #251822;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #e19d00;
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    display: inline-block;
+    border: 1px solid var(--purple);
+    color: var(--purple);
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.hero-note {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 530px;
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 22px;
+    left: -20px;
+    background: white;
+    color: var(--purple);
+    padding: 13px 20px;
+    border-radius: 5px;
+    box-shadow: 0 5px 25px #00000015;
+    font-weight: 700;
+}
+
+.image-label span {
+    color: var(--yellow);
+    margin-right: 5px;
+}
+
+
+
+.menu-section {
+    padding: 90px 8%;
+    background: #F6F0E8;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2,
+.about-content h2,
+.contact-section h2 {
+    font-family: 'Yatra One', cursive;
+    font-size: clamp(30px, 4vw, 43px);
+    color: var(--purple);
+    line-height: 1.35;
+}
+
+.section-heading h2 span {
+    color: #B46A24;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+.search-container {
+    max-width: 560px;
+    height: 55px;
+    margin: 0 auto 30px;
+    background: white;
+    display: flex;
+    align-items: center;
+    border: 1px solid #e6dcd4;
+    border-radius: 7px;
+    padding: 0 17px;
+}
+
+.search-container > span {
+    font-size: 25px;
+    color: var(--purple);
+    margin-right: 12px;
+}
+
+.search-container input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: var(--text);
+    min-width: 0;
+}
+
+.search-container input:focus {
+    outline: 2px solid var(--yellow);
+    outline-offset: 5px;
+}
+
+.search-container button {
+    background: none;
+    border: none;
+    color: var(--muted);
+    padding: 8px;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.category {
+    border: 1px solid #ded3ca;
+    background: transparent;
+    color: var(--purple);
+    padding: 10px 19px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.category:hover,
+.category.active {
+    background: var(--purple);
+    color: white;
+    border-color: var(--purple);
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 9px;
+    overflow: hidden;
+    border: 1px solid #eee5dd;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #4A194210;
+}
+
+.food-card img {
+    width: 100%;
+    height: 215px;
+    object-fit: cover;
+}
+
+.food-details {
+    padding: 19px;
+}
+
+.food-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.food-top h3 {
+    color: var(--purple);
+    font-size: 19px;
+}
+
+.food-type {
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.veg {
+    color: var(--green);
+}
+
+.nonveg {
+    color: #B32626;
+}
+
+.food-details p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 10px 0 18px;
+}
+
+.food-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.food-price {
+    color: var(--purple);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.add-button {
+    border: none;
+    background: var(--yellow);
+    color: #251822;
+    padding: 9px 16px;
+    border-radius: 4px;
+    font-weight: 800;
+}
+
+.add-button:hover {
+    background: #e19d00;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 40px;
+    color: var(--muted);
+}
+
+
+
+
+.about-section {
+    padding: 95px 9%;
+    display: flex;
+    align-items: center;
+    gap: 65px;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-content h2 {
+    margin-bottom: 20px;
+}
+
+.about-content > p:not(.eyebrow) {
+    color: var(--muted);
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.hindi-line {
+    font-family: 'Yatra One', cursive;
+    color: #B46A24 !important;
+    font-size: 22px;
+}
+
+.about-content .primary-button {
+    margin-top: 12px;
+}
+
+.contact-section {
+    padding: 75px 20px;
+    text-align: center;
+    background: #F6F0E8;
+}
+
+.contact-section h2 {
+    margin-bottom: 10px;
+}
+
+.contact-section > p:not(.eyebrow) {
+    color: var(--muted);
+}
+
+.contact-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--purple);
+    font-weight: 800;
+    border-bottom: 2px solid var(--yellow);
+    padding-bottom: 4px;
+}
+
+
+.footer {
+    background: var(--purple);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer-logo {
+    font-family: 'Yatra One', cursive;
+    font-size: 35px;
+}
+
+.footer p {
+    margin-top: 10px;
+    color: #eee0e9;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 25px !important;
+}
+
+
+/* CART DRAWER */
+
+.cart-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #00000070;
+    z-index: 200;
+}
+
+.cart-overlay.show {
+    display: block;
+}
+
+.cart-drawer {
+    position: fixed;
+    right: -450px;
+    top: 0;
+    width: min(420px, 100%);
+    height: 100vh;
+    height: 100dvh;
+    visibility: hidden;
+    background: white;
+    z-index: 201;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    transition: right 0.3s ease, visibility 0.3s;
+}
+
+.cart-drawer.open {
+    right: 0;
+    visibility: visible;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-header h2 {
+    font-family: 'Yatra One', cursive;
+    color: var(--purple);
+}
+
+.cart-header button {
+    background: none;
+    border: none;
+    font-size: 23px;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding-top: 15px;
+}
+
+.empty-cart {
+    text-align: center;
+    color: var(--muted);
+    margin-top: 50px;
+}
+
+.cart-item {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 13px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    color: var(--purple);
+    font-size: 15px;
+}
+
+.cart-item-info p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.quantity-controls button {
+    width: 25px;
+    height: 25px;
+    border: 1px solid #ddd;
+    background: #f8f4ef;
+    border-radius: 4px;
+}
+
+.remove-button {
+    border: none;
+    background: none;
+    color: #a52c2c;
+    font-size: 12px;
+}
+
+.cart-footer {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    font-size: 18px;
+}
+
+.total-row strong {
+    color: var(--purple);
+}
+
+.checkout-button {
+    width: 100%;
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: 800;
+}
+
+.checkout-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.demo-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 100px);
+    background: var(--purple);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 300;
+    text-align: center;
+}
+
+.toast.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 55px 6%;
+        gap: 30px;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        padding: 70px 6%;
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 760px) {
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .nav-links.show { display: flex; }
+
+    .menu-toggle { display: block; }
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .cart-button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero-image {
+        max-width: 100%;
+    }
+
+    .hero-image img {
+        height: 290px;
+    }
+
+    .image-label {
+        left: 10px;
+    }
+
+    .menu-section {
+        padding: 65px 5%;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card img {
+        height: 230px;
+    }
+
+    .about-section {
+        flex-direction: column;
+        padding: 65px 6%;
+    }
+
+    .about-image img {
+        height: 280px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .category-list {
+        gap: 8px;
+    }
+
+    .category {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+}
+
+.hero { background: var(--purple); }
+.hero h1 { color: var(--cream); }
+.hero-description, .hero-note { color: #eadbe6; }
+.secondary-button { color: var(--cream); border-color: var(--yellow); }
+.hero-image img {
+    height: 470px;
+    border-radius: 999px 999px 8px 8px;
+    border: 4px solid var(--yellow);
+    background: #6b2d60;
+}
+.image-label { font-family: 'Yatra One', cursive; }
+.hero { border-bottom: 10px solid var(--yellow); }
+
+@media (max-width: 650px) {
+    .hero-image img { height: 330px; }
+    .image-label { left: 10px; }
+}
+
+
+.food-card img, .about-image img, .cart-item img { background: #eadfd5; }
+
+.footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 22px; margin-top: 18px; }
+.checkout {
+    margin: auto;
+    width: min(520px, 94%);
+    max-height: 90vh;
+    border: none;
+    border-top: 8px solid var(--yellow);
+    border-radius: 10px;
+    padding: 26px;
+    background: var(--cream);
+    color: var(--text);
+}
+.checkout::backdrop { background: #1d0a19b0; }
+.checkout h2 { font-family: 'Yatra One', cursive; color: var(--purple); }
+.checkout h3 { margin-top: 12px; }
+.checkout label { display: block; font-weight: 700; margin-top: 8px; }
+.checkout input, .checkout textarea {
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #cbbbb0;
+    border-radius: 5px;
+}
+.checkout [aria-invalid="true"] { border-color: #B32626; }
+.error { color: #B32626; font-size: 13px; min-height: 20px; }
+.dialog-close { float: right; background: none; border: none; font-size: 22px; }
+.summary-row { display: flex; justify-content: space-between; gap: 15px; padding: 4px 0; }
+.summary-total { border-top: 1px dashed #b9a89c; font-weight: 800; margin-bottom: 10px; }
+#confirmation p { margin: 10px 0; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+}
+.login-button {
+    display: inline-block;
+    text-decoration: none;
+    color: #4A1942;
+    font-family: 'Mukta', sans-serif;
+    font-weight: 700;
+    padding: 9px 22px;
+    border: 1px solid #4A1942;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #4A1942;
+    color: #FFFBF5;
+}
+        @media (min-width: 761px) and (max-width: 1000px) {
+            .navbar { padding-left: 3%; padding-right: 3%; }
+            .nav-links { gap: 14px; }
+        }
+
+/* ================================
+   ZAYKA CHECKOUT MODAL
+================================ */
+
+.checkout-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(20, 12, 20, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.checkout-modal {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #FFFBF5;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+.checkout-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.checkout-header h2 {
+  margin: 0;
+  color: #4A1942;
+  font-size: 25px;
+}
+
+.checkout-header button {
+  border: none;
+  background: transparent;
+  color: #4A1942;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.checkout-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkout-modal label {
+  color: #4A1942;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.checkout-modal input,
+.checkout-modal textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #ded3dc;
+  border-radius: 9px;
+  background: white;
+  color: #333;
+  font: inherit;
+  outline: none;
+}
+
+.checkout-modal input:focus,
+.checkout-modal textarea:focus {
+  border-color: #4A1942;
+  box-shadow: 0 0 0 3px rgba(74, 25, 66, 0.1);
+}
+
+.checkout-modal textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18px;
+  padding: 16px 0;
+  border-top: 1px solid #e5dce4;
+  color: #4A1942;
+  font-size: 18px;
+}
+
+.checkout-error {
+  color: #c62828;
+  font-size: 14px;
+}
+
+.checkout-modal .checkout-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #4A1942;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkout-modal .checkout-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .checkout-modal {
+    padding: 20px;
+  }
+
+  .checkout-header h2 {
+    font-size: 21px;
+  }
+}
+
+/* ================================
+   ZAYKA AUTHENTICATION
+   Adapted from original auth.css
+================================ */
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 25px 15px;
+  background: var(--purple);
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  padding: 32px 28px;
+  background: var(--cream);
+  border-top: 8px solid var(--yellow);
+  border-radius: 10px;
+}
+
+.auth-card > .logo {
+  display: inline-flex;
+  flex-direction: column;
+  color: var(--purple);
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.auth-card > .logo span {
+  color: var(--yellow);
+}
+
+.auth-card > .logo small {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.auth-card h1 {
+  font-family: 'Yatra One', cursive;
+  color: var(--purple);
+  margin: 18px 0 8px;
+}
+
+.auth-card > p {
+  color: var(--text);
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-card label {
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 11px;
+  font-size: 16px;
+  font-family: inherit;
+  border: 1px solid #cbbbb0;
+  border-radius: 5px;
+  background: white;
+}
+
+.auth-card form button {
+  margin-top: 10px;
+}
+
+.auth-card button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.auth-card .auth-error {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #B32626;
+}
+
+.auth-card .auth-switch {
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.auth-card .auth-switch a,
+.auth-card .back-home {
+  color: var(--purple);
+  font-weight: 700;
+}
+
+.auth-card .back-home {
+  display: inline-block;
+  margin-top: 12px;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+}
+
+/* ZAYKA authentication visual corrections */
+
+.auth-card {
+  width: min(420px, 100%);
+  margin: auto;
+  padding: 32px 28px;
+  background: var(--cream);
+  border-top: 8px solid var(--yellow);
+  border-radius: 10px;
+}
+
+/* Keep the yellow dot beside ZAYKA */
+.auth-card > .logo {
+  display: block;
+  flex-direction: unset;
+  color: var(--purple);
+  font-family: 'Yatra One', cursive;
+  font-size: 36px;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.auth-card > .logo span {
+  display: inline;
+  color: var(--yellow);
+}
+
+.auth-card > .logo small {
+  display: block;
+  font-family: 'Mukta', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* Original ZAYKA button appearance */
+.auth-card form button {
+  width: 100%;
+  padding: 12px 18px;
+  margin-top: 10px;
+  background: var(--purple);
+  color: white;
+  border: 2px solid var(--purple);
+  border-radius: 5px;
+  font-family: 'Mukta', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-card form button:hover:not(:disabled) {
+  background: var(--yellow);
+  color: var(--purple);
+  border-color: var(--yellow);
+}
+
+.auth-card form button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+/* =====================================
+   ZAYKA - MY ORDERS PAGE
+===================================== */
+
+.orders-page {
+  min-height: 100vh;
+  padding: 45px 7%;
+  background: var(--cream);
+  color: var(--text-h);
+}
+
+.orders-page > .logo {
+  display: inline-block;
+  color: var(--purple);
+  font-family: 'Yatra One', cursive;
+  font-size: 35px;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.orders-page > .logo span {
+  color: var(--yellow);
+}
+
+.orders-page > .logo small {
+  display: block;
+  font-family: 'Mukta', sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.orders-page > h1 {
+  margin: 45px 0 5px;
+  color: var(--purple);
+  font-family: 'Yatra One', cursive;
+  font-size: clamp(34px, 5vw, 52px);
+}
+
+.orders-page > p {
+  color: var(--text);
+  font-size: 17px;
+}
+
+.order-card {
+  max-width: 850px;
+  margin: 25px 0;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eee4d9;
+  border-left: 6px solid var(--yellow);
+  border-radius: 13px;
+  box-shadow: 0 8px 25px rgba(50, 30, 60, 0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 30px rgba(50, 30, 60, 0.11);
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee8e1;
+}
+
+.order-card-header strong {
+  color: var(--purple);
+  font-size: 17px;
+}
+
+.order-status {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 30px;
+  background: #fff3d5;
+  color: #805300;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.order-status.confirmed {
+  background: #e8efff;
+  color: #3158a5;
+}
+
+.order-status.preparing {
+  background: #f3e9ff;
+  color: #7739a8;
+}
+
+.order-status.out-for-delivery {
+  background: #e3f5ff;
+  color: #176a91;
+}
+
+.order-status.delivered {
+  background: #e4f6e9;
+  color: #21733a;
+}
+
+.order-status.cancelled {
+  background: #ffe8e8;
+  color: #b32626;
+}
+
+.order-card > p {
+  color: var(--text);
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 15px 0;
+}
+
+.order-items > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--text-h);
+  font-size: 15px;
+}
+
+.order-card h3 {
+  margin: 12px 0 0;
+  padding-top: 15px;
+  border-top: 1px dashed #ded3c8;
+  color: var(--purple);
+  text-align: right;
+  font-size: 20px;
+}
+
+.empty-orders {
+  max-width: 600px;
+  margin: 55px auto;
+  padding: 45px 25px;
+  text-align: center;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #eee4d9;
+  box-shadow: 0 8px 25px rgba(50, 30, 60, 0.06);
+}
+
+.empty-orders h2 {
+  color: var(--purple);
+  font-family: 'Yatra One', cursive;
+  font-size: 28px;
+}
+
+.empty-orders p {
+  color: var(--text);
+  margin-bottom: 25px;
+}
+
+.empty-orders .checkout-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background: var(--purple);
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.empty-orders .checkout-button:hover {
+  background: var(--yellow);
+  color: var(--purple);
+}
+
+@media (max-width: 600px) {
+  .orders-page {
+    padding: 28px 18px;
+  }
+
+  .order-card {
+    padding: 18px;
+  }
+
+  .order-card-header strong {
+    font-size: 14px;
+  }
+
+  .order-items > div {
+    font-size: 14px;
+  }
+}
+
