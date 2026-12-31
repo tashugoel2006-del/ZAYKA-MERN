@@ -12,6 +12,7 @@ import authRoutes from "./routes/authRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";                          
 import adminRoutes from "./routes/adminRoutes.js";
 import aiRoutes from "./routes/aiRoutes.js";
+import mongoose from "mongoose";
 dotenv.config();
 
 const app = express();
@@ -49,14 +50,15 @@ app.use("/api/ai", aiRoutes);
 
 // Health check
 app.get("/api/health", (req, res) => {
-  res.status(200).json({
+  const databaseConnected = mongoose.connection.readyState === 1;
+
+  res.status(databaseConnected ? 200 : 503).json({
     success: true,
     message: "ZAYKA API is running!",
-    database: "Connected",
+    database: databaseConnected ? "Connected" : "Disconnected",
     timestamp: new Date().toISOString(),
   });
 });
-
 // Start only after MongoDB connects
 const startServer = async () => {
   try {
