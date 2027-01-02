@@ -18,8 +18,16 @@ export default function Login() {
     setLoading(true);
 
     try {
-      await login({ email, password });
-      navigate("/");
+      const response = await login({ email, password });
+
+      const loggedInUser =
+        response.user || response.data?.user || response.data;
+
+      if (loggedInUser?.role === "admin") {
+        navigate("/admin", { replace: true });
+      } else {
+        navigate("/", { replace: true });
+      }
     } catch (err) {
       setError(
         err.response?.data?.message || "Unable to log in. Please try again."

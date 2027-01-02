@@ -17,6 +17,7 @@ export default function Navbar({ count, onCart, onSoon }) {
   async function handleLogout() {
     try {
       await logout();
+      setOpen(false);
     } catch (error) {
       console.error("Logout failed:", error);
     }
@@ -40,17 +41,28 @@ export default function Navbar({ count, onCart, onSoon }) {
           </a>
         ))}
 
-<Link to="/my-orders" onClick={() => setOpen(false)}>
-  My Orders
-</Link>
+        {user && user.role !== "admin" && (
+          <Link to="/my-orders" onClick={() => setOpen(false)}>
+            My Orders
+          </Link>
+        )}
+
+        {user?.role === "admin" && (
+          <Link
+            to="/admin"
+            className="admin-nav-link"
+            onClick={() => setOpen(false)}
+          >
+            Admin Dashboard
+          </Link>
+        )}
       </nav>
 
       <div className="nav-actions">
         {user ? (
           <>
-            <span className="login-button">
-              {user.name}
-            </span>
+            <span className="login-button">{user.name}</span>
+
             <button className="login-button" onClick={handleLogout}>
               Logout
             </button>
